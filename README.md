@@ -18,6 +18,10 @@ Update situs setelah menambah tes atau mengubah kode:
 git add -A && git commit -m "update" && git push
 ```
 
+## Game (`game/`)
+
+`game/index.html` dibangun dari folder `../ielts-game` (`python3 build.py` di sana menyalinnya ke sini). Online: `/game/`. AI pakai API key Gemini milik sendiri lewat tombol ⚙ AI; key hanya disimpan di browser, tidak di repo.
+
 ## Menambah tes Listening dari YouTube
 
 ```

@@ -180,6 +180,7 @@ views.home = () => {
       return `<div style="margin:8px 0"><div class="spread small"><span>${nm}</span><span>${bandPill(v)} ${v >= S.target ? "✓" : `<span class="muted">kurang ${fmt(S.target - v)}</span>`}</span></div><div class="bar"><div style="width:${v / 9 * 100}%;background:${v >= S.target ? "var(--good)" : "var(--accent)"}"></div></div></div>`;
     }).join("") + `<p class="small muted">Prioritaskan skill dengan gap terbesar.</p>` : `<p class="muted">Belum ada skor. Kerjakan mock test lalu catat di <a href="#/progress">Progress</a> — “take mock tests early”.</p>`}</div>
   </div>
+  <a class="card" href="game/" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;text-decoration:none;color:inherit"><div><b>🎮 Road to Band 8: versi game</b><div class="small muted">Jalani 12 minggu persiapan sebagai karakter, sampai Exam Day. Bisa pakai AI Gemini dengan API key sendiri.</div></div><span class="btn">Main →</span></a>
   <h2>Sistem belajar mingguan</h2>
   <div class="week">${[1, 2, 3, 4, 5, 6, 0].map(i => `<div class="day ${i === d ? "today" : ""}"><b>${names[i]}</b><div class="f">${C.schedule[i].focus}</div><div class="muted">${C.schedule[i].tasks[0]}</div></div>`).join("")}</div>
   <h2>Perjalanan 6.0 → 8.0</h2>
