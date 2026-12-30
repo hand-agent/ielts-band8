@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1e22" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Band 8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>Road to Band 8.0 — IELTS Study App</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <nav class="side" id="nav">
+    <div class="brand"><span class="brand-mark">8.0</span><div><b>Road to Band 8</b><small>IELTS study app</small></div></div>
+    <a href="#/home" data-r="home"><i>⌂</i>Hari ini</a>
+    <a href="#/speaking" data-r="speaking"><i>🎙</i>Speaking</a>
+    <a href="#/writing" data-r="writing"><i>✎</i>Writing</a>
+    <a href="#/vocab" data-r="vocab"><i>❖</i>Vocab</a>
+    <a href="#/listening" data-r="listening"><i>🎧</i>Listening</a>
+    <a href="#/reading" data-r="reading"><i>📖</i>Reading</a>
+    <a href="#/grammar" data-r="grammar"><i>¶</i>Grammar</a>
+    <a href="#/progress" data-r="progress"><i>↗</i>Progress</a>
+    <div class="side-foot">Materi: “Let's Talk IELTS”, Speaking Vocabulary &amp; Collocation Bank, Writing Vocabulary Bank — oleh Barkah (@brklstmdy).</div>
+  </nav>
+  <main id="app"></main>
+</div>
+<div id="toast"></div>
+<script src="bank.js"></script>
+<script src="content.js"></script>
+<script src="data/speaking_bank.js" onerror="0"></script>
+<script src="data/task1.js" onerror="0"></script>
+<script src="data/task2/index.js" onerror="0"></script>
+<script src="data/reading/index.js" onerror="0"></script>
+<script src="data/listening/index.js" onerror="0"></script>
+<script src="app.js"></script>
+</body>
+</html>

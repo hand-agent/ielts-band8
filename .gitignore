@@ -1,0 +1,13 @@
+.DS_Store
+zz_*
+tools/.venv/
+tools/raw/
+tools/__pycache__/
+tools/ocr
+# Media hasil unduhan YouTube: hanya lokal (versi online memakai embed YouTube)
+data/listening/*/*.mp3
+data/listening/*/*.jpg
+data/listening/*/*.mp4
+data/listening/*/*.m4a
+data/listening/*/*.json3
+*.mp4
